@@ -109,3 +109,5 @@ playground/
 
 # API keys (pydantic-deep TUI)
 keys.toml
+# VoanhCode local API keys (never commit)
+.voanh/
